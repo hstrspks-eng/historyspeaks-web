@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="History Speaks — Every week, a figure from history analyzes today's news. AI audio podcast.">
+  <title>History Speaks — History Has Opinions About Your News</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,300;0,400;0,600;0,700;1,300&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ── HEADER ──────────────────────────────────────────── -->
+<header id="site-header">
+  <nav class="nav-inner">
+    <a class="nav-logo" href="#" data-route="home">
+      History<span>Speaks</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#" data-route="home" data-nav="home">Home</a></li>
+      <li><a href="#" data-route="episodes" data-nav="episodes">Episodes</a></li>
+      <li><a href="#" data-route="personalities" data-nav="personalities">Figures</a></li>
+      <li><a href="#" data-route="about" data-nav="about">About</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="search" id="search-input" placeholder="Search…" autocomplete="off" aria-label="Search">
+      </div>
+      <div class="lang-toggle" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ja">JA</button>
+      </div>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ── MOBILE NAV ──────────────────────────────────────── -->
+<nav id="mobile-nav" aria-label="Mobile navigation">
+  <a href="#" data-route="home" data-nav="home">Home</a>
+  <a href="#" data-route="episodes" data-nav="episodes">Episodes</a>
+  <a href="#" data-route="personalities" data-nav="personalities">Historical Figures</a>
+  <a href="#" data-route="about" data-nav="about">About</a>
+</nav>
+
+<!-- ── VIEW: HOME ──────────────────────────────────────── -->
+<div id="view-home" class="view">
+
+  <!-- Hero -->
+  <section id="hero" aria-label="Hero">
+    <div id="hero-bg" role="img" aria-label="History Speaks hero image"></div>
+    <div id="hero-overlay" aria-hidden="true"></div>
+    <div id="hero-content" class="container">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <!-- Featured latest episode -->
+  <section id="featured-episode">
+    <!-- Rendered by JS -->
+  </section>
+
+  <!-- Episode grid -->
+  <section id="home-episodes">
+    <!-- Rendered by JS -->
+  </section>
+
+  <!-- Personalities strip -->
+  <section id="personalities-strip">
+    <!-- Rendered by JS -->
+  </section>
+
+</div>
+
+<!-- ── VIEW: EPISODES ──────────────────────────────────── -->
+<div id="view-episodes" class="view">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ── VIEW: EPISODE DETAIL ────────────────────────────── -->
+<div id="view-episode-detail" class="view">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ── VIEW: PERSONALITIES ─────────────────────────────── -->
+<div id="view-personalities" class="view">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ── VIEW: PERSONALITY DETAIL ────────────────────────── -->
+<div id="view-personality-detail" class="view">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ── VIEW: ABOUT ─────────────────────────────────────── -->
+<div id="view-about" class="view">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ── VIEW: SEARCH ────────────────────────────────────── -->
+<div id="view-search" class="view">
+  <!-- Rendered by JS -->
+</div>
+
+<!-- ── FOOTER ──────────────────────────────────────────── -->
+<footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo">History<span style="color:var(--gold)">Speaks</span></div>
+      <p>History doesn't repeat itself.<br>But it always has opinions about your news.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <h5>Navigate</h5>
+      <ul id="footer-nav-links">
+        <!-- Rendered by JS -->
+      </ul>
+    </nav>
+    <div class="footer-nav">
+      <h5>Contact</h5>
+      <a href="mailto:hstrspks@gmail.com" class="footer-email">hstrspks@gmail.com</a>
+      <a href="https://x.com/hstrspks" target="_blank" rel="noopener" class="footer-email" style="display:block;margin-top:0.4rem">𝕏 @hstrspks</a>
+      <div style="margin-top:1.25rem">
+        <h5>Disclaimer</h5>
+        <p class="footer-disclaimer">
+          This is an AI-generated entertainment and satire project. All statements attributed to historical figures are entirely fictional and do not represent historical fact.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 History Speaks. AI-generated content.</p>
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="ja">JA</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ── SCRIPTS ──────────────────────────────────────────── -->
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
